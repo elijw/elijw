@@ -1,4 +1,4 @@
-I type things into the thing and things happen
+I utilize NI (Natural Intelligence)
 
 <!--
 **elijw/elijw** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
